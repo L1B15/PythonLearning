@@ -57,11 +57,37 @@ def main():
     #不写start，默认从头开始。不写end，默认到结尾。负数表示从后往前数。
 
     #String is immutable
-    word[0] = "J" #TypeError: 'str' object does not support item assignment
+    #word[0] = "J" #TypeError: 'str' object does not support item assignment
     new_word = "J" + word[1:] #output: Jython 这里创建了一个新的字符串对象，而不是修改原来的字符串对象
     print(new_word)
 
+    #Lists
+    numbers = [1, 2, 3, 4, 5]
+    items = [1, "Python", True, 10.5] 
+    print(numbers[0])
+    print(items[-1])
+    print(numbers[1:3]) #output: [2, 3]
 
+    numbers.append(6)
+    numbers.remove(2)
+    numbers.pop()
+    numbers.insert(0, 100) #insert 100 at index 0
+    print(len(numbers))
 
+    data = [
+        [1, 2, 3],
+        [4, 5, 6]
+    ]  #List within a list
+    print(data[0]) #output: [1, 2, 3]
+    print(data[1][2]) #output: 6
+
+    #Assignment & Mutability
+    rgb = ["Red", "Green", "Blue"]
+    rgba = rgb #两个variables指向同一个list object
+    rgba.append("Alpha")
+    print(rgb) #output: ['Red', 'Green', 'Blue', 'Alpha'] 这里rgb也被修改了，因为它们指向同一个list object
+
+    rgba = rgb[:] #这里创建了一个新的list object，rgba和rgb不再指向同一个list object
+    print(rgba) #output: ['Red', 'Green', 'Blue', 'Alpha']
 if __name__ == "__main__":
     main()
