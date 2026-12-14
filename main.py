@@ -45,7 +45,7 @@ def main():
     #String Length
     print(len(message))
 
-    #Index Slicing
+    #INDEX SLICING
     word = "Python"
     print(word[0]) #output: P
     print(word[-1]) #output: n
@@ -61,7 +61,7 @@ def main():
     new_word = "J" + word[1:] #output: Jython 这里创建了一个新的字符串对象，而不是修改原来的字符串对象
     print(new_word)
 
-    #Lists
+    #LISTS
     numbers = [1, 2, 3, 4, 5]
     items = [1, "Python", True, 10.5] 
     print(numbers[0])
@@ -81,7 +81,7 @@ def main():
     print(data[0]) #output: [1, 2, 3]
     print(data[1][2]) #output: 6
 
-    #Assignment & Mutability
+    #ASSIGNMENT & MUTABILITY
     rgb = ["Red", "Green", "Blue"]
     rgba = rgb #两个variables指向同一个list object
     rgba.append("Alpha")
@@ -89,5 +89,43 @@ def main():
 
     rgba = rgb[:] #这里创建了一个新的list object，rgba和rgb不再指向同一个list object
     print(rgba) #output: ['Red', 'Green', 'Blue', 'Alpha']
+
+    #只有list\dict\set是mutable，其他都是immutable
+
+    #CONDITIONS & LOOPS
+
+    #While Loop
+    count = 0
+    while count < 5:
+        print(count)
+        count += 1
+
+    #If / Else
+    age = 25
+    if age >= 18:
+        print("Adult")
+    else:
+        print("Minor")
+
+    score = 85
+    if score >= 90:
+        print("A")
+    elif score >= 80:
+        print("B")
+    elif score >= 70:
+        print("C")
+    else:
+        print("D")
+
+    #FOR LOOP
+    numbers = [1, 2, 3, 4, 5]
+
+    for number in numbers:
+        print(number)
+
+    #RANGE
+    for i in range(5):
+        print(i) #output: 0 1 2 3 4
+
 if __name__ == "__main__":
     main()
